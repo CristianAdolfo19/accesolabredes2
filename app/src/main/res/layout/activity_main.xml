@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EEF3FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="REGISTRO LABREDES"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="#0B2F9F"
+            android:paddingBottom="15dp"/>
+
+        <EditText android:id="@+id/txtNControl" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="No. Control" android:background="#FFFFFF" android:padding="12dp" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/txtNombre" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nombre Alumno" android:background="#FFFFFF" android:padding="12dp" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/txtGrupo" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Grupo" android:background="#FFFFFF" android:padding="12dp" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/txtCarrera" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Carrera" android:background="#FFFFFF" android:padding="12dp" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/txtDocente" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Docente" android:background="#FFFFFF" android:padding="12dp" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/txtMateria" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Materia" android:background="#FFFFFF" android:padding="12dp" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/txtActividad" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Actividad" android:background="#FFFFFF" android:padding="12dp" android:layout_marginBottom="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3"
+            android:layout_marginBottom="15dp">
+            <EditText android:id="@+id/txtFecha" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="DD/MM/AAAA" android:background="#FFFFFF" android:padding="10dp" android:layout_marginRight="4dp" android:textSize="14sp"/>
+            <EditText android:id="@+id/txtHoraEntrada" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="Entrada" android:background="#FFFFFF" android:padding="10dp" android:layout_marginRight="4dp" android:textSize="14sp"/>
+            <EditText android:id="@+id/txtHoraSalida" android:layout_width="0dp" android:layout_height="wrap_content" android:hint="Salida" android:background="#FFFFFF" android:padding="10dp" android:layout_weight="1" android:textSize="14sp"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnAutoFecha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Establecer Fecha y Hora Actual"
+            android:backgroundTint="#424242"
+            android:layout_marginBottom="15dp"/>
+
+        <Button
+            android:id="@+id/btnGuardar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Guardar Mi Acceso"
+            android:backgroundTint="#0B2F9F"
+            android:textSize="16sp"/>
+
+        <Button
+            android:id="@+id/btnIrAdmin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Modo Administrador"
+            android:backgroundTint="#37474F"
+            android:layout_marginTop="20dp"/>
+
+    </LinearLayout>
+</ScrollView>

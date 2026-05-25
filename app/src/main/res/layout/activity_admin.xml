@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ECEFF1">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PANEL DE CONTROL (ADMIN)"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="#263238"
+            android:paddingBottom="15dp"/>
+
+        <EditText android:id="@+id/txtIdAdmin" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="ID Registro (Para Modificar/Eliminar)" android:inputType="number" android:background="#FFFFFF" android:padding="12dp" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/txtNControlAdmin" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="No. Control" android:background="#FFFFFF" android:padding="12dp" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/txtNombreAdmin" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nombre" android:background="#FFFFFF" android:padding="12dp" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/txtGrupoAdmin" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Grupo" android:background="#FFFFFF" android:padding="12dp" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/txtCarreraAdmin" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Carrera" android:background="#FFFFFF" android:padding="12dp" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/txtDocenteAdmin" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Docente" android:background="#FFFFFF" android:padding="12dp" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/txtMateriaAdmin" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Materia" android:background="#FFFFFF" android:padding="12dp" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/txtActividadAdmin" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Actividad" android:background="#FFFFFF" android:padding="12dp" android:layout_marginBottom="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3"
+            android:layout_marginBottom="15dp">
+            <EditText android:id="@+id/txtFechaAdmin" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="DD/MM/AAAA" android:background="#FFFFFF" android:padding="10dp" android:layout_marginRight="4dp" android:textSize="14sp"/>
+            <EditText android:id="@+id/txtHoraEntradaAdmin" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="Entrada" android:background="#FFFFFF" android:padding="10dp" android:layout_marginRight="4dp" android:textSize="14sp"/>
+            <EditText android:id="@+id/txtHoraSalidaAdmin" android:layout_width="0dp" android:layout_height="wrap_content" android:hint="Salida" android:background="#FFFFFF" android:padding="10dp" android:layout_weight="1" android:textSize="14sp"/>
+        </LinearLayout>
+
+        <Button android:id="@+id/btnConsultarAdmin" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Consultar Base de Datos" android:backgroundTint="#1565C0"/>
+        <Button android:id="@+id/btnModificarAdmin" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Modificar Registro" android:backgroundTint="#FFB300" android:layout_marginTop="6dp"/>
+        <Button android:id="@+id/btnEliminarAdmin" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Eliminar Registro" android:backgroundTint="#E53935" android:layout_marginTop="6dp"/>
+
+        <TextView
+            android:id="@+id/txtResultadoAdmin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="15sp"
+            android:paddingTop="20dp"
+            android:textColor="#000000"/>
+    </LinearLayout>
+</ScrollView>
